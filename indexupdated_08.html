@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANDRUALE ERICK-Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 20px;
+        max-width: 1200px;
+        margin-inline: auto;
+        overflow-x: hidden;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      header {
+        text-align: center;
+      }
+
+      header > img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        margin: 5px;
+      }
+
+      .main-nav {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      main {
+        width: 100%;
+      }
+
+      #modules {
+        overflow-x: auto;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      th, td {
+        padding: 10px;
+        text-align: left;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+      }
+
+      .gallery-item {
+        min-width: 0;
+      }
+
+      .card {
+        padding: 15px;
+        overflow-wrap: break-word;
+      }
+
+      footer {
+        overflow-wrap: break-word;
+      }
+
+      @media (max-width: 800px) {
+        .gallery-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        header > img {
+          width: 150px;
+          height: 150px;
+        }
+      }
+
+      @media (max-width: 520px) {
+        body {
+          padding: 12px;
+        }
+
+        header > img {
+          width: 120px;
+          height: 120px;
+        }
+
+        h1 {
+          font-size: 1.7rem;
+        }
+
+        .main-nav {
+          gap: 10px;
+        }
+
+        .gallery-grid {
+          grid-template-columns: 1fr;
+        }
+
+        th, td {
+          padding: 8px;
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+
+</head>
+<body>
+  <header>
+    <img src="mypic.jpg" alt="erick smiling" width="200" height="200">
+    <img src="logox.jpg" alt="My Logo" width="200" height="200">
+    <h1>ANDRUALE ERICK</h1>
+    <p>MUNI UNIVERSITY-ISM STUDENT</p>
+    <nav class="main-nav">
+      <a href="#about">About</a>
+      <a href="#modules">Modules</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>My name is Andruale Erick. I am studying ISM at Muni University. I completed my A level at Arua Public SS. I like learning new ideas in computing.</p>
+      <h3>My Goals</h3>
+      <p>My main goal is to become a computer engineer and a professor of AI.</p>
+    </section>
+
+    <section id="modules">
+      <h2>MY FAVOURITE COURSE MODULES</h2>
+      <div style="overflow-x:auto;">
+        <table border="1">
+        <thead>
+          <tr>
+            <th>Course Module</th>
+            <th>Why I love It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Web Application Development</td>
+            <td>It teaches me how to develop modern responsive websites</td>
+          </tr>
+          <tr>
+            <td>Discrete Maths</td>
+            <td>It broadens my thinking skills so that it will help me in programming</td>
+          </tr>
+          <tr>
+            <td>Computer Literacy</td>
+            <td>It teaches me skills necessary to help the computer illiterate</td>
+          </tr>
+        </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>MY INTERESTS</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item card">
+          <h3>Programming</h3>
+          <p>Building small web apps and practicing new languages.</p>
+        </div>
+        <div class="gallery-item card">
+          <h3>Artificial Intelligence</h3>
+          <p>Reading about how AI models are trained and used.</p>
+        </div>
+        <div class="gallery-item card">
+          <h3>Problem Solving</h3>
+          <p>Working through Discrete Maths and logic puzzles.</p>
+        </div>
+        <div class="gallery-item card">
+          <h3>Open Source</h3>
+          <p>Following projects and sharing my own code on GitHub.</p>
+        </div>
+        <div class="gallery-item card">
+          <h3>Teaching</h3>
+          <p>Helping computer-illiterate learners get comfortable with tech.</p>
+        </div>
+        <div class="gallery-item card">
+          <h3>Design</h3>
+          <p>Practicing layout with Flexbox and Grid, like on this page.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>For more about me. <a href="https://github.com/ikay325/itm1131-portfolio.git">Check on my GitHub Profile</a></p>
+  </footer>
+</body>
+</html>
